@@ -1,0 +1,30 @@
+# Ignore build output
+target/
+test-output/
+allure-results/
+
+# Logs
+logs/
+*.log
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+# Maven
+!/src/
